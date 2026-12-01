@@ -5,10 +5,10 @@
   hosts: all
   gather_facts: true
   vars:
-    php_default_version: 8.5
+    php_default_version: 8.6
 
     php:
-     - version: php85
+     - version: php86
 
   tasks:
     - name: Install packages
