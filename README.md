@@ -6,6 +6,10 @@ Ansible role providing multiple PHP versions on Debian.
 Changelog
 ---------
 
+1.12.0
+
+* Support PHP 8.6
+
 1.11.0
 
 * feat: switch Ubuntu repozitories from PPA to deb.sury.org
